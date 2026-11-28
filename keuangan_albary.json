@@ -3815,11 +3815,16 @@
           "nama": "kebutuhan",
           "saldo": 0,
           "mataUang": "Rp"
+        },
+        {
+          "nama": "tabungan",
+          "saldo": 0,
+          "mataUang": "Rp"
         }
       ],
       "transaksi": []
     }
   ],
   "albary_user_terakhir": "12",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "0"
 }
