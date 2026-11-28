@@ -3818,7 +3818,7 @@
         },
         {
           "nama": "tabungan",
-          "saldo": 2500000,
+          "saldo": 2000000,
           "mataUang": "Rp"
         }
       ],
@@ -3830,6 +3830,15 @@
           "jumlah": 2500000,
           "mataUang": "Rp",
           "keterangan": "",
+          "tanggal": "2026-11-28"
+        },
+        {
+          "id": "1795908821733982",
+          "kantong": 1,
+          "jenis": "keluar",
+          "jumlah": 500000,
+          "mataUang": "Rp",
+          "keterangan": "emas 0.5 g",
           "tanggal": "2026-11-28"
         }
       ]
