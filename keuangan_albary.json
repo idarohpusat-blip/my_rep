@@ -3820,6 +3820,11 @@
           "nama": "tabungan",
           "saldo": 2000000,
           "mataUang": "Rp"
+        },
+        {
+          "nama": "emas",
+          "saldo": 0,
+          "mataUang": "Rp"
         }
       ],
       "transaksi": [
