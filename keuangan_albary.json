@@ -3810,7 +3810,13 @@
     },
     {
       "nama": "ismail",
-      "kantong": [],
+      "kantong": [
+        {
+          "nama": "kebutuhan",
+          "saldo": 0,
+          "mataUang": "Rp"
+        }
+      ],
       "transaksi": []
     }
   ],
