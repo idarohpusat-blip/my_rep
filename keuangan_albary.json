@@ -3823,7 +3823,7 @@
         },
         {
           "nama": "emas",
-          "saldo": 0,
+          "saldo": 500000,
           "mataUang": "Rp"
         }
       ],
@@ -3845,10 +3845,19 @@
           "mataUang": "Rp",
           "keterangan": "emas 0.5 g",
           "tanggal": "2026-11-28"
+        },
+        {
+          "id": "1795908853391941",
+          "kantong": 2,
+          "jenis": "masuk",
+          "jumlah": 500000,
+          "mataUang": "Rp",
+          "keterangan": "emas 0.5 g",
+          "tanggal": "2026-11-28"
         }
       ]
     }
   ],
   "albary_user_terakhir": "12",
-  "albary_kantong_terakhir": "1"
+  "albary_kantong_terakhir": "2"
 }
