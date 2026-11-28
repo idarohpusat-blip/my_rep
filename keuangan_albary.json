@@ -3818,13 +3818,23 @@
         },
         {
           "nama": "tabungan",
-          "saldo": 0,
+          "saldo": 2500000,
           "mataUang": "Rp"
         }
       ],
-      "transaksi": []
+      "transaksi": [
+        {
+          "id": "1795908789577811",
+          "kantong": 1,
+          "jenis": "masuk",
+          "jumlah": 2500000,
+          "mataUang": "Rp",
+          "keterangan": "",
+          "tanggal": "2026-11-28"
+        }
+      ]
     }
   ],
   "albary_user_terakhir": "12",
-  "albary_kantong_terakhir": "0"
+  "albary_kantong_terakhir": "1"
 }
