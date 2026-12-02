@@ -3822,13 +3822,23 @@
       "kantong": [
         {
           "nama": "Rasna",
-          "saldo": 0,
+          "saldo": 19000,
           "mataUang": "Rp"
         }
       ],
-      "transaksi": []
+      "transaksi": [
+        {
+          "id": "1796204559232373",
+          "kantong": 0,
+          "jenis": "masuk",
+          "jumlah": 19000,
+          "mataUang": "Rp",
+          "keterangan": "Gas",
+          "tanggal": "2026-12-02"
+        }
+      ]
     }
   ],
   "albary_user_terakhir": "12",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "0"
 }
