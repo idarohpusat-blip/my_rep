@@ -3819,7 +3819,13 @@
     },
     {
       "nama": "Rasna",
-      "kantong": [],
+      "kantong": [
+        {
+          "nama": "Rasna",
+          "saldo": 0,
+          "mataUang": "Rp"
+        }
+      ],
       "transaksi": []
     }
   ],
