@@ -3816,8 +3816,13 @@
           "tanggal": "2026-11-23"
         }
       ]
+    },
+    {
+      "nama": "Rasna",
+      "kantong": [],
+      "transaksi": []
     }
   ],
-  "albary_user_terakhir": "9",
-  "albary_kantong_terakhir": "5"
+  "albary_user_terakhir": "12",
+  "albary_kantong_terakhir": "-1"
 }
