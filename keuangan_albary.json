@@ -3556,7 +3556,7 @@
         },
         {
           "nama": "Cincin",
-          "saldo": 4000000,
+          "saldo": 420000,
           "mataUang": "Rp"
         },
         {
@@ -3709,6 +3709,15 @@
           "mataUang": "Rp",
           "keterangan": "Sapi",
           "tanggal": "2026-11-22"
+        },
+        {
+          "id": "1796190419736243",
+          "kantong": 5,
+          "jenis": "keluar",
+          "jumlah": 3580000,
+          "mataUang": "Rp",
+          "keterangan": "2 cincin 1,1Gram dan 1 Gram",
+          "tanggal": "2026-12-02"
         }
       ]
     },
@@ -3810,5 +3819,5 @@
     }
   ],
   "albary_user_terakhir": "9",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "5"
 }
