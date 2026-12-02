@@ -3551,7 +3551,7 @@
         },
         {
           "nama": "Irang irang baju kaki sampai kepala",
-          "saldo": 2500000,
+          "saldo": 2499999,
           "mataUang": "Rp"
         },
         {
@@ -3718,6 +3718,15 @@
           "mataUang": "Rp",
           "keterangan": "2 cincin 1,1Gram dan 1 Gram",
           "tanggal": "2026-12-02"
+        },
+        {
+          "id": "1796251258000113",
+          "kantong": 4,
+          "jenis": "keluar",
+          "jumlah": 1,
+          "mataUang": "Rp",
+          "keterangan": "087762172770",
+          "tanggal": "2026-12-02"
         }
       ]
     },
@@ -3819,5 +3828,5 @@
     }
   ],
   "albary_user_terakhir": "9",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "4"
 }
