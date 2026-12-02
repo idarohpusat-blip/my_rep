@@ -3551,7 +3551,7 @@
         },
         {
           "nama": "Irang irang baju kaki sampai kepala",
-          "saldo": 2499999,
+          "saldo": 2000000,
           "mataUang": "Rp"
         },
         {
@@ -3723,9 +3723,9 @@
           "id": "1796251258000113",
           "kantong": 4,
           "jenis": "keluar",
-          "jumlah": 1,
+          "jumlah": 500000,
           "mataUang": "Rp",
-          "keterangan": "087762172770",
+          "keterangan": "087762172770 Tamrin Lemari belum di bayar",
           "tanggal": "2026-12-02"
         }
       ]
