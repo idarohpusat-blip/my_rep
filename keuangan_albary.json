@@ -2674,6 +2674,11 @@
           "nama": "Nafis dan inam",
           "saldo": -100000,
           "mataUang": "Rp"
+        },
+        {
+          "nama": "Kahfi",
+          "saldo": 0,
+          "mataUang": "Rp"
         }
       ],
       "transaksi": [
@@ -3828,5 +3833,5 @@
     }
   ],
   "albary_user_terakhir": "3",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "3"
 }
