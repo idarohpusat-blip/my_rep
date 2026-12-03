@@ -2677,7 +2677,7 @@
         },
         {
           "nama": "Kahfi",
-          "saldo": 0,
+          "saldo": -10000,
           "mataUang": "Rp"
         }
       ],
@@ -2762,6 +2762,15 @@
           "mataUang": "Rp",
           "keterangan": "In'am tidak boleh minta uang lagi kecuali kalau di kasih",
           "tanggal": "2026-11-03"
+        },
+        {
+          "id": "1796273448918161",
+          "kantong": 5,
+          "jenis": "keluar",
+          "jumlah": 10000,
+          "mataUang": "Rp",
+          "keterangan": "Belum bayaar",
+          "tanggal": "2026-12-03"
         }
       ]
     },
@@ -3833,5 +3842,5 @@
     }
   ],
   "albary_user_terakhir": "3",
-  "albary_kantong_terakhir": "3"
+  "albary_kantong_terakhir": "5"
 }
