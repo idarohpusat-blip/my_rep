@@ -3560,7 +3560,7 @@
         },
         {
           "nama": "Pa Penre",
-          "saldo": 41400000,
+          "saldo": 2400000,
           "mataUang": "Rp"
         },
         {
@@ -3741,6 +3741,15 @@
           "mataUang": "Rp",
           "keterangan": "087762172770 Tamrin Lemari belum di bayar",
           "tanggal": "2026-12-02"
+        },
+        {
+          "id": "1796459935044276",
+          "kantong": 3,
+          "jenis": "keluar",
+          "jumlah": 39000000,
+          "mataUang": "Rp",
+          "keterangan": "Uang pannai sudah Di TF",
+          "tanggal": "2026-12-05"
         }
       ]
     },
@@ -3842,5 +3851,5 @@
     }
   ],
   "albary_user_terakhir": "9",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "3"
 }
