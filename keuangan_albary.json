@@ -2794,7 +2794,7 @@
         },
         {
           "nama": "Keluarga 7,5%",
-          "saldo": 111666,
+          "saldo": -47859,
           "mataUang": "Rp"
         },
         {
@@ -2827,15 +2827,6 @@
           "kantong": 2,
           "jenis": "masuk",
           "jumlah": 531750,
-          "mataUang": "Rp",
-          "keterangan": "Kas Usaha Albary Haromain",
-          "tanggal": "2026-01-10"
-        },
-        {
-          "id": "1768003674987789",
-          "kantong": 3,
-          "jenis": "masuk",
-          "jumlah": 159525,
           "mataUang": "Rp",
           "keterangan": "Kas Usaha Albary Haromain",
           "tanggal": "2026-01-10"
