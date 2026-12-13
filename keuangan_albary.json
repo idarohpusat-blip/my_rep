@@ -3567,7 +3567,7 @@
       "kantong": [
         {
           "nama": "Mama",
-          "saldo": 3450000,
+          "saldo": 4255000,
           "mataUang": "Rp"
         }
       ],
@@ -3579,6 +3579,15 @@
           "jumlah": 3450000,
           "mataUang": "Rp",
           "keterangan": "Gaji sd",
+          "tanggal": "2026-12-13"
+        },
+        {
+          "id": "1797171675300534",
+          "kantong": 0,
+          "jenis": "masuk",
+          "jumlah": 805000,
+          "mataUang": "Rp",
+          "keterangan": "Gaji Pondok",
           "tanggal": "2026-12-13"
         }
       ]
