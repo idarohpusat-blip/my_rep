@@ -3561,8 +3561,13 @@
           "tanggal": "2026-11-23"
         }
       ]
+    },
+    {
+      "nama": "Nadzor gajii",
+      "kantong": [],
+      "transaksi": []
     }
   ],
-  "albary_user_terakhir": "10",
+  "albary_user_terakhir": "11",
   "albary_kantong_terakhir": "-1"
 }
