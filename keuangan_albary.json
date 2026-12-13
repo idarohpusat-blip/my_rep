@@ -3567,7 +3567,7 @@
       "kantong": [
         {
           "nama": "Mama",
-          "saldo": 2829500,
+          "saldo": 1980650,
           "mataUang": "Rp"
         }
       ],
@@ -3606,6 +3606,15 @@
           "jumlah": 1000000,
           "mataUang": "Rp",
           "keterangan": "Gajii Awal",
+          "tanggal": "2026-12-13"
+        },
+        {
+          "id": "1797173847198914",
+          "kantong": 0,
+          "jenis": "keluar",
+          "jumlah": 848850,
+          "mataUang": "Rp",
+          "keterangan": "Mama",
           "tanggal": "2026-12-13"
         }
       ]
