@@ -3564,7 +3564,13 @@
     },
     {
       "nama": "Nadzor gajii",
-      "kantong": [],
+      "kantong": [
+        {
+          "nama": "Mama",
+          "saldo": 0,
+          "mataUang": "Rp"
+        }
+      ],
       "transaksi": []
     }
   ],
