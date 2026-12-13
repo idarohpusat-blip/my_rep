@@ -3567,7 +3567,7 @@
       "kantong": [
         {
           "nama": "Mama",
-          "saldo": 3829500,
+          "saldo": 2829500,
           "mataUang": "Rp"
         }
       ],
@@ -3597,6 +3597,15 @@
           "jumlah": 425500,
           "mataUang": "Rp",
           "keterangan": "Potongan untuk Ustadz muus",
+          "tanggal": "2026-12-13"
+        },
+        {
+          "id": "1797171731364442",
+          "kantong": 0,
+          "jenis": "keluar",
+          "jumlah": 1000000,
+          "mataUang": "Rp",
+          "keterangan": "Gajii Awal",
           "tanggal": "2026-12-13"
         }
       ]
