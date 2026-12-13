@@ -3567,13 +3567,23 @@
       "kantong": [
         {
           "nama": "Mama",
-          "saldo": 0,
+          "saldo": 3450000,
           "mataUang": "Rp"
         }
       ],
-      "transaksi": []
+      "transaksi": [
+        {
+          "id": "1797171652118330",
+          "kantong": 0,
+          "jenis": "masuk",
+          "jumlah": 3450000,
+          "mataUang": "Rp",
+          "keterangan": "Gaji sd",
+          "tanggal": "2026-12-13"
+        }
+      ]
     }
   ],
   "albary_user_terakhir": "11",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "0"
 }
