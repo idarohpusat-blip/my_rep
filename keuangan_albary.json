@@ -3231,7 +3231,7 @@
       "kantong": [
         {
           "nama": "Tim Sukses",
-          "saldo": 3250001,
+          "saldo": 3250002,
           "mataUang": "Rp"
         },
         {
@@ -3444,6 +3444,15 @@
           "jumlah": 1,
           "mataUang": "Rp",
           "keterangan": "Kammah melipat undangan",
+          "tanggal": "2026-12-13"
+        },
+        {
+          "id": "179712103879267",
+          "kantong": 0,
+          "jenis": "masuk",
+          "jumlah": 1,
+          "mataUang": "Rp",
+          "keterangan": "Print undangan mama fira",
           "tanggal": "2026-12-13"
         }
       ]
