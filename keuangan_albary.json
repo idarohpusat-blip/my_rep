@@ -3251,7 +3251,7 @@
         },
         {
           "nama": "Irang irang baju kaki sampai kepala",
-          "saldo": 1040000,
+          "saldo": 903000,
           "mataUang": "Rp"
         },
         {
@@ -3517,6 +3517,15 @@
           "mataUang": "Rp",
           "keterangan": "Cetak undagan mama fira belum bayar",
           "tanggal": "2026-12-15"
+        },
+        {
+          "id": "179733275586889",
+          "kantong": 4,
+          "jenis": "keluar",
+          "jumlah": 137000,
+          "mataUang": "Rp",
+          "keterangan": "Belum bayar mama fira tempat kue orang irang irang",
+          "tanggal": "2026-12-15"
         }
       ]
     },
@@ -3609,5 +3618,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "1"
+  "albary_kantong_terakhir": "4"
 }
