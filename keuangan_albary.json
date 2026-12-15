@@ -3251,7 +3251,7 @@
         },
         {
           "nama": "Irang irang baju kaki sampai kepala",
-          "saldo": 1440000,
+          "saldo": 1040000,
           "mataUang": "Rp"
         },
         {
@@ -3480,6 +3480,15 @@
           "jumlah": 320000,
           "mataUang": "Rp",
           "keterangan": "Sabuun",
+          "tanggal": "2026-12-15"
+        },
+        {
+          "id": "1797331998831908",
+          "kantong": 4,
+          "jenis": "keluar",
+          "jumlah": 400000,
+          "mataUang": "Rp",
+          "keterangan": "Jilbab sama jubah",
           "tanggal": "2026-12-15"
         }
       ]
