@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 9600000,
+          "saldo": 9320000,
           "mataUang": "Rp"
         },
         {
@@ -3499,6 +3499,15 @@
           "mataUang": "Rp",
           "keterangan": "Dp dekorasi",
           "tanggal": "2026-12-15"
+        },
+        {
+          "id": "1797332386732720",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 280000,
+          "mataUang": "Rp",
+          "keterangan": "Lasuna cella 10kg",
+          "tanggal": "2026-12-15"
         }
       ]
     },
@@ -3591,5 +3600,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "1"
+  "albary_kantong_terakhir": "2"
 }
