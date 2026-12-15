@@ -3497,72 +3497,6 @@
       ]
     },
     {
-      "nama": "Persiapan Nikah",
-      "kantong": [
-        {
-          "nama": "Persiapan Nikah",
-          "saldo": 7400000,
-          "mataUang": "Rp"
-        }
-      ],
-      "transaksi": [
-        {
-          "id": "1795435738913182",
-          "kantong": 0,
-          "jenis": "masuk",
-          "jumlah": 60000000,
-          "mataUang": "Rp",
-          "keterangan": "Saldo",
-          "tanggal": "2026-11-23"
-        },
-        {
-          "id": "1795435757268547",
-          "kantong": 0,
-          "jenis": "keluar",
-          "jumlah": 40000000,
-          "mataUang": "Rp",
-          "keterangan": "Papenree",
-          "tanggal": "2026-11-23"
-        },
-        {
-          "id": "179543581980335",
-          "kantong": 0,
-          "jenis": "keluar",
-          "jumlah": 3500000,
-          "mataUang": "Rp",
-          "keterangan": "Indo botting",
-          "tanggal": "2026-11-23"
-        },
-        {
-          "id": "1795435834692479",
-          "kantong": 0,
-          "jenis": "keluar",
-          "jumlah": 3000000,
-          "mataUang": "Rp",
-          "keterangan": "Haji nayaa",
-          "tanggal": "2026-11-23"
-        },
-        {
-          "id": "1795435852151471",
-          "kantong": 0,
-          "jenis": "keluar",
-          "jumlah": 2500000,
-          "mataUang": "Rp",
-          "keterangan": "Irang irang",
-          "tanggal": "2026-11-23"
-        },
-        {
-          "id": "1795435890014183",
-          "kantong": 0,
-          "jenis": "keluar",
-          "jumlah": 3600000,
-          "mataUang": "Rp",
-          "keterangan": "Cincing",
-          "tanggal": "2026-11-23"
-        }
-      ]
-    },
-    {
       "nama": "Nadzor gajii",
       "kantong": [
         {
@@ -3620,6 +3554,6 @@
       ]
     }
   ],
-  "albary_user_terakhir": "10",
+  "albary_user_terakhir": "0",
   "albary_kantong_terakhir": "-1"
 }
