@@ -3236,7 +3236,7 @@
         },
         {
           "nama": "Lambing lambing dan pelengkap",
-          "saldo": 6000001,
+          "saldo": 4500001,
           "mataUang": "Rp"
         },
         {
@@ -3490,6 +3490,15 @@
           "mataUang": "Rp",
           "keterangan": "Jilbab sama jubah",
           "tanggal": "2026-12-15"
+        },
+        {
+          "id": "1797332054957212",
+          "kantong": 1,
+          "jenis": "keluar",
+          "jumlah": 1500000,
+          "mataUang": "Rp",
+          "keterangan": "Dp dekorasi",
+          "tanggal": "2026-12-15"
         }
       ]
     },
@@ -3582,5 +3591,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "4"
+  "albary_kantong_terakhir": "1"
 }
