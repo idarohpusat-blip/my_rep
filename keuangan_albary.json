@@ -3251,7 +3251,7 @@
         },
         {
           "nama": "Irang irang baju kaki sampai kepala",
-          "saldo": 2000000,
+          "saldo": 1760000,
           "mataUang": "Rp"
         },
         {
@@ -3463,6 +3463,15 @@
           "mataUang": "Rp",
           "keterangan": "Jata undangan bapak belum di bayar",
           "tanggal": "2026-12-13"
+        },
+        {
+          "id": "1797331840876814",
+          "kantong": 4,
+          "jenis": "keluar",
+          "jumlah": 240000,
+          "mataUang": "Rp",
+          "keterangan": "Makan",
+          "tanggal": "2026-12-15"
         }
       ]
     },
@@ -3555,5 +3564,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "-1"
+  "albary_kantong_terakhir": "4"
 }
