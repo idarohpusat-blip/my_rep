@@ -3263,6 +3263,11 @@
           "nama": "Sapi",
           "saldo": 7000000,
           "mataUang": "Rp"
+        },
+        {
+          "nama": "Ka jum",
+          "saldo": 0,
+          "mataUang": "Rp"
         }
       ],
       "transaksi": [
