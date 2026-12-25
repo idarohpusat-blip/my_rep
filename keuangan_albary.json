@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 9320000,
+          "saldo": 6320000,
           "mataUang": "Rp"
         },
         {
@@ -3540,6 +3540,15 @@
           "mataUang": "Rp",
           "keterangan": "Cabenya Iwali belum di bayar",
           "tanggal": "2026-12-24"
+        },
+        {
+          "id": "1798157423573997",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 3000000,
+          "mataUang": "Rp",
+          "keterangan": "Mama dan tanta naya",
+          "tanggal": "2026-12-25"
         }
       ]
     },
@@ -3632,5 +3641,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "0"
+  "albary_kantong_terakhir": "2"
 }
