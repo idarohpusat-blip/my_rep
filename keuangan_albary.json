@@ -3266,7 +3266,7 @@
         },
         {
           "nama": "Ka jum",
-          "saldo": -50,
+          "saldo": -21050,
           "mataUang": "Rp"
         }
       ],
@@ -3557,6 +3557,15 @@
           "jumlah": 50,
           "mataUang": "Rp",
           "keterangan": "Bensin",
+          "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798193199724414",
+          "kantong": 7,
+          "jenis": "keluar",
+          "jumlah": 21000,
+          "mataUang": "Rp",
+          "keterangan": "Jajan",
           "tanggal": "2026-12-25"
         }
       ]
