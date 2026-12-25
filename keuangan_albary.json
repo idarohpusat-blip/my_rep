@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 4880000,
+          "saldo": 3980000,
           "mataUang": "Rp"
         },
         {
@@ -3575,6 +3575,15 @@
           "jumlah": 1440000,
           "mataUang": "Rp",
           "keterangan": "Beras 1 Pikul",
+          "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798235215740639",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 900000,
+          "mataUang": "Rp",
+          "keterangan": "Beras ketan dan bers 25kg",
           "tanggal": "2026-12-25"
         }
       ]
