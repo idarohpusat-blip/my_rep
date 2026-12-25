@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 3980000,
+          "saldo": 3760000,
           "mataUang": "Rp"
         },
         {
@@ -3584,6 +3584,15 @@
           "jumlah": 900000,
           "mataUang": "Rp",
           "keterangan": "Beras ketan dan bers 25kg",
+          "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798235495549715",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 220000,
+          "mataUang": "Rp",
+          "keterangan": "Minyak kita",
           "tanggal": "2026-12-25"
         }
       ]
