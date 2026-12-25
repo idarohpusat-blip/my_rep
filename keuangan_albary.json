@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 6320000,
+          "saldo": 4880000,
           "mataUang": "Rp"
         },
         {
@@ -3567,6 +3567,15 @@
           "mataUang": "Rp",
           "keterangan": "Jajan",
           "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798235192834805",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 1440000,
+          "mataUang": "Rp",
+          "keterangan": "Beras 1 Pikul",
+          "tanggal": "2026-12-25"
         }
       ]
     },
@@ -3659,5 +3668,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "7"
+  "albary_kantong_terakhir": "2"
 }
