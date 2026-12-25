@@ -3266,7 +3266,7 @@
         },
         {
           "nama": "Ka jum",
-          "saldo": 0,
+          "saldo": -50,
           "mataUang": "Rp"
         }
       ],
@@ -3549,6 +3549,15 @@
           "mataUang": "Rp",
           "keterangan": "Mama dan tanta naya",
           "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798193183303988",
+          "kantong": 7,
+          "jenis": "keluar",
+          "jumlah": 50,
+          "mataUang": "Rp",
+          "keterangan": "Bensin",
+          "tanggal": "2026-12-25"
         }
       ]
     },
@@ -3641,5 +3650,5 @@
     }
   ],
   "albary_user_terakhir": "8",
-  "albary_kantong_terakhir": "2"
+  "albary_kantong_terakhir": "7"
 }
