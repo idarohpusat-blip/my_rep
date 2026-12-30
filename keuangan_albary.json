@@ -3241,7 +3241,7 @@
         },
         {
           "nama": "Dapur",
-          "saldo": 3760000,
+          "saldo": 2320000,
           "mataUang": "Rp"
         },
         {
@@ -3594,6 +3594,15 @@
           "mataUang": "Rp",
           "keterangan": "Minyak kita",
           "tanggal": "2026-12-25"
+        },
+        {
+          "id": "1798608143044746",
+          "kantong": 2,
+          "jenis": "keluar",
+          "jumlah": 1440000,
+          "mataUang": "Rp",
+          "keterangan": "Beras 1 pikul",
+          "tanggal": "2026-12-30"
         }
       ]
     },
